@@ -1,0 +1,14 @@
+name:  First Gihub actions   workflow
+on: 
+  push:
+jobs:
+ first-job:
+   runs-on: ubuntu-latest
+   steps:
+    - name: Print message
+      run: echo "welcome-to-GithubActions"
+    -  name:  display   date
+       run: date
+    - name:  display current directory
+      run: pwd
+ 
